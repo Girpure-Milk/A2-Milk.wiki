@@ -10,7 +10,7 @@ There is no doubt that milk is essential for strong bones and calcium. But why s
 
 When cows feed more natural food like grass and in a free-range, the milk carries an improved protein level. A2 milk is rich in omega-3 which is essential for protection against heart diseases, cancer, and arthritis. The term organic milk includes organic fodder and grasslands that have not been treated with chemical pesticides.
 
-A2 vs Regular Milk 	
+A2 vs Regular Milk https://girpure.in	
 
 Nutrient Availability
 A2 Milk is full of Vitamins and Minerals like omega 3, Vitamin D, A, B12 Contains elements such as calcium, proteins, magnesium, iodine, and many more, contingently providing various health benefits. While Deficient in major nutrients, essentially as the result of using growth hormones, AI, unhealthy non-organic cow provisions, containing BCM-7 responsible for many health issues.
